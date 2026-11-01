@@ -1,6 +1,6 @@
 {
-  "last_attempt_utc": null,
-  "international_source_check": "not_run",
-  "germany_source_check": "not_run",
-  "description": "First scheduled run on 2026-11-01 Europe/Berlin; not yet verified."
+  "last_attempt_utc": "2026-11-01T14:17:06+00:00",
+  "international_source_check": "success",
+  "germany_source_check": "success",
+  "description": "Missing or blocked official source data leaves the last verified figures unchanged."
 }
